@@ -589,6 +589,10 @@
       box-shadow: inset 0 1px 3px rgba(0,0,0,.10), 0 0 0 3px rgba(196,164,74,.25);
     }
     .hero__form select option { color: #1C2B1E; background: #fff; }
+    /* Google address suggestions under the homepage address box */
+    .pac-container { z-index: 9999; border-radius: 8px; margin-top: 4px; box-shadow: 0 8px 24px rgba(0,0,0,.18); border: none; font-family: 'DM Sans', sans-serif; }
+    .pac-item { padding: 8px 12px; font-size: 14px; cursor: pointer; }
+    .pac-item-query { font-size: 14px; }
     .hero__form .btn { width: 100%; justify-content: center; }
     .hero__step { display: flex; flex-direction: column; gap: 12px; }
     .hero__step[hidden] { display: none; }
@@ -2163,7 +2167,11 @@
     });
     // Enter in step 1 moves on instead of trying to submit the whole form
     step1.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); goNext(); }
+      if (e.key !== 'Enter' || e.target.tagName !== 'INPUT') return;
+      e.preventDefault();
+      // Enter on a highlighted address suggestion picks it; don't move on yet
+      if (e.target.name === 'Address' && document.querySelector('.pac-container .pac-item-selected')) return;
+      goNext();
     });
   })();
 
@@ -2248,6 +2256,24 @@
   if (API_KEY === 'YOUR_GOOGLE_MAPS_API_KEY') return;
 
   window.initGoogleReviews = function() {
+    // Address suggestions on the homepage quote form, favoring West Tennessee
+    try {
+      var addrInput = document.getElementById('lawn-address');
+      if (addrInput && google.maps.places.Autocomplete) {
+        var ac = new google.maps.places.Autocomplete(addrInput, {
+          componentRestrictions: { country: 'us' },
+          bounds: { south: 34.95, west: -90.35, north: 36.70, east: -87.80 },
+          strictBounds: true, // suggest only West TN addresses; any typed address is still accepted
+          types: ['address'],
+          fields: ['formatted_address']
+        });
+        ac.addListener('place_changed', function() {
+          var place = ac.getPlace();
+          if (place && place.formatted_address) addrInput.value = place.formatted_address.replace(/, USA$/, '');
+        });
+      }
+    } catch (e) {}
+
     var svc = new google.maps.places.PlacesService(document.createElement('div'));
     svc.getDetails({ placeId: PLACE_ID, fields: ['reviews','rating','user_ratings_total'] }, function(place, status) {
       if (status !== google.maps.places.PlacesServiceStatus.OK || !place) return;
