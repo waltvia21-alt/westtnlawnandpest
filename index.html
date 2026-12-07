@@ -2293,7 +2293,12 @@
         document.getElementById('reviews-summary').style.display = 'block';
       }
 
-      var reviews = (place.reviews || []).filter(function(r) { return r.text; });
+      // Reviewers left off the homepage (owner's call): one review per family name
+      var HIDE = ['karen via'];
+      var reviews = (place.reviews || []).filter(function(r) {
+        var who = ((r.authorAttribution || {}).displayName || '').trim().toLowerCase();
+        return r.text && HIDE.indexOf(who) === -1;
+      });
       if (reviews.length) {
         var five = reviews.filter(function(r){ return r.rating === 5; });
         var show = (five.length >= 2 ? five : reviews).slice(0, 3);
