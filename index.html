@@ -2274,35 +2274,45 @@
       }
     } catch (e) {}
 
-    var svc = new google.maps.places.PlacesService(document.createElement('div'));
-    svc.getDetails({ placeId: PLACE_ID, fields: ['reviews','rating','user_ratings_total'] }, function(place, status) {
-      if (status !== google.maps.places.PlacesServiceStatus.OK || !place) return;
-
+    // Reviews use Google's newer Place lookup; the older getDetails call
+    // returns NOT_FOUND for this listing even though the Place ID is right.
+    function esc(v) {
+      return String(v == null ? '' : v).replace(/[&<>"']/g, function(c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+    google.maps.importLibrary('places').then(function(lib) {
+      var place = new lib.Place({ id: PLACE_ID });
+      return place.fetchFields({ fields: ['rating', 'userRatingCount', 'reviews'] }).then(function() { return place; });
+    }).then(function(place) {
       if (place.rating) {
         var full = Math.round(place.rating);
         document.getElementById('reviews-rating-num').textContent = place.rating.toFixed(1);
         document.getElementById('reviews-rating-stars').textContent = '★'.repeat(full) + '☆'.repeat(5 - full);
-        document.getElementById('reviews-rating-count').textContent = (place.user_ratings_total || 0) + ' Google reviews';
+        document.getElementById('reviews-rating-count').textContent = (place.userRatingCount || 0) + ' Google reviews';
         document.getElementById('reviews-summary').style.display = 'block';
       }
 
-      if (place.reviews && place.reviews.length) {
-        var five = place.reviews.filter(function(r){ return r.rating === 5; });
-        var show = (five.length >= 2 ? five : place.reviews).slice(0, 3);
+      var reviews = (place.reviews || []).filter(function(r) { return r.text; });
+      if (reviews.length) {
+        var five = reviews.filter(function(r){ return r.rating === 5; });
+        var show = (five.length >= 2 ? five : reviews).slice(0, 3);
         document.getElementById('reviews-grid').innerHTML = show.map(function(r) {
+          var who = r.authorAttribution || {};
+          var photo = /^https:\/\//.test(who.photoURI || '') ? who.photoURI : '';
           return '<div class="review-card">'
-            + '<div class="review-card__stars">' + '★'.repeat(r.rating) + '</div>'
-            + '<p class="review-card__text">“' + r.text + '”</p>'
+            + '<div class="review-card__stars">' + '★'.repeat(Math.max(0, Math.min(5, r.rating || 0))) + '</div>'
+            + '<p class="review-card__text">“' + esc(r.text) + '”</p>'
             + '<div class="review-card__author">'
-            + '<img src="' + r.profile_photo_url + '" alt="' + r.author_name + '" class="review-card__avatar" loading="lazy" width="40" height="40" style="border-radius:50%;object-fit:cover;" />'
-            + '<div><div class="review-card__name">' + r.author_name + '</div>'
-            + '<div class="review-card__loc">' + r.relative_time_description + '</div></div>'
+            + (photo ? '<img src="' + esc(photo) + '" alt="' + esc(who.displayName) + '" class="review-card__avatar" loading="lazy" width="40" height="40" referrerpolicy="no-referrer" style="border-radius:50%;object-fit:cover;" />' : '')
+            + '<div><div class="review-card__name">' + esc(who.displayName) + '</div>'
+            + '<div class="review-card__loc">' + esc(r.relativePublishTimeDescription) + '</div></div>'
             + '</div></div>';
         }).join('');
         var ph = document.getElementById('reviews-placeholder');
         if (ph) ph.style.display = 'none';
       }
-    });
+    }).catch(function() {});
   };
 
   var s = document.createElement('script');
