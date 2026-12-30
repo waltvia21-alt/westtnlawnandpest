@@ -7,6 +7,386 @@ faq (list of (question, answer)), cta_title, cta_text.
 */
 
 export const POSTS = [
+// ------------------------------------------------------------------
+// 1. HUB PAGE: links to every other page below
+{
+"slug": "why-does-my-lawn-look-bad-jackson-tn",
+"title": "Why Does My Lawn Look So Bad? A Jackson, TN Checklist",
+"description": "Most bad-looking lawns in Jackson, TN come down to five causes: weeds, wrong-time fertilizer, packed clay, low mowing and shade. Find yours and fix it.",
+"h1": "Why Does My Lawn Look So Bad? A Jackson, TN Checklist",
+"sub": "Five causes explain most rough-looking lawns around Jackson. Here's how to tell which one you have.",
+"tag": "Lawn Care",
+"summary": "Weeds, fertilizer at the wrong time, packed clay soil, low mowing and shade cause most bad lawns here. Match what you see to the cause and the fix.",
+"date": "2026-12-30",
+"body": `
+<p>Most bad-looking lawns in Jackson come down to five things: <strong>weeds that got ahead of the grass, feeding at the wrong time for the grass type, packed clay soil, mowing too low, and Bermuda trying to grow in shade.</strong> Find which one you have, and most lawns turn around in one growing season.</p>
+
+<h2>Start by Knowing Your Grass</h2>
+<ul>
+<li><strong>Bermuda:</strong> the most common lawn here. Fine blades, spreads by runners, and turns tan from about November to April.</li>
+<li><strong>Zoysia:</strong> thicker and softer than Bermuda, also tan in winter, slow to spread.</li>
+<li><strong>Tall fescue:</strong> wider blades, grows in clumps, and stays green all winter. Common in shady yards.</li>
+</ul>
+<p>Many problems start when one is treated like another. A lot of Jackson yards have Bermuda in the sun and fescue in the shade, and those two need opposite schedules.</p>
+
+<h2>Match What You See</h2>
+<div class="table-wrap">
+<table>
+<tr><th>What your lawn looks like</th><th>Where to start</th></tr>
+<tr><td>Weeds everywhere in summer</td><td><a href="crabgrass-took-over-lawn-west-tennessee">Crabgrass took over my lawn</a></td></tr>
+<tr><td>Clover, dandelions and broadleaf weeds</td><td><a href="kill-clover-weeds-without-killing-grass-jackson-tn">Killing weeds without killing grass</a></td></tr>
+<tr><td>Brown or dead patches</td><td><a href="brown-patches-in-lawn-west-tennessee">Brown patches by season</a></td></tr>
+<tr><td>Yellow or pale grass</td><td><a href="why-is-my-grass-turning-yellow-jackson-tn">Why grass turns yellow</a></td></tr>
+<tr><td>Thin grass and bare dirt</td><td><a href="fix-bare-spots-thin-lawn-jackson-tn">Fixing bare spots</a></td></tr>
+<tr><td>Green clumps in a tan winter lawn</td><td><a href="winter-weeds-dormant-bermuda-lawn-west-tennessee">Winter weeds in dormant Bermuda</a></td></tr>
+</table>
+</div>
+
+<h2>The Five Most Common Causes Here</h2>
+<ol>
+<li><strong>Pre-emergent went down late or not at all.</strong> Crabgrass starts sprouting once the soil warms to about 55&deg;F, usually in March in West Tennessee. The first pre-emergent has to be down by late February or early March, with a second one 6 to 8 weeks later. (More in our guide on <a href="when-to-apply-pre-emergent-west-tennessee">when to apply pre-emergent</a>.)</li>
+<li><strong>Fertilizer at the wrong time.</strong> Bermuda and zoysia feed from May through August. Fescue feeds in the fall. Feeding Bermuda in March mostly feeds the weeds, and feeding fescue in summer feeds disease. See our <a href="bermuda-grass-fertilizer-schedule-west-tennessee">Bermuda schedule</a> and <a href="when-to-fertilize-fescue-west-tennessee">fescue schedule</a>.</li>
+<li><strong>Packed clay soil.</strong> West Tennessee silt and clay, and the fill dirt around new houses, pack down hard. Water runs off and roots stay shallow. Core aeration once a year fixes most of it.</li>
+<li><strong>Mowing too low or too seldom.</strong> Keep Bermuda about 1.5 to 2 inches with a regular rotary mower and fescue 3 to 4 inches. Never cut off more than a third of the blade at once.</li>
+<li><strong>Shade.</strong> Bermuda needs at least 6 hours of direct sun. Under big oaks and maples it thins out a little more every year.</li>
+</ol>
+
+<div class="callout">
+<p><strong>Cheap first step:</strong> a soil test through the Madison County Extension office tells you whether your soil needs lime. Many West Tennessee soils run acidic, and grass in acidic soil can't use the fertilizer you give it.</p>
+</div>
+`,
+"faq": [
+["Why does my lawn look worse than my neighbor's?",
+"Usually it's timing and grass type, not effort. A lawn that missed its spring pre-emergent, got fed on the wrong schedule for its grass, or is Bermuda growing in shade will fall behind even if it's watered and mowed."],
+["Can a bad lawn be fixed in one season?",
+"Most can. Weeds, feeding and mowing problems turn around in one growing season once the timing is right. Shade and very packed soil take longer, because the cause has to be fixed first."],
+["What's the first thing to check?",
+"Figure out your grass type. Bermuda, zoysia and fescue need different fertilizer timing and mowing heights, and many problems start when one is treated like another."],
+],
+"cta_title": "Not Sure What's Wrong With Your Lawn?",
+"cta_text": "Weed control and fertilization are the core of what we do. We'll look at your yard for free and tell you which of these is going on.",
+},
+
+// ------------------------------------------------------------------
+// 2.
+{
+"slug": "brown-patches-in-lawn-west-tennessee",
+"title": "Brown Patches in Your Lawn? Causes by Season | West Tennessee",
+"description": "What causes brown patches in Jackson, TN lawns: spring dead spot, large patch, brown patch disease, drought, armyworms and grubs, sorted by season.",
+"h1": "Why Does My Lawn Have Brown Patches?",
+"sub": "In West Tennessee, the season and your grass type point to the cause. Here's how to read the spots.",
+"tag": "Lawn Care",
+"summary": "Spring dead spot, large patch, brown patch disease, drought, armyworms or grubs? The season and your grass type usually tell you which one, and each has a different fix.",
+"date": "2026-12-30",
+"body": `
+<p>In Jackson, the cause of brown patches depends mostly on the season and your type of grass. <strong>Round dead spots in Bermuda in spring are usually spring dead spot, large tan patches in zoysia are usually large patch disease, summer patches in fescue are usually brown patch disease, and late-summer patches that peel up like carpet are usually grubs.</strong></p>
+
+<h2>Spring (March to May)</h2>
+<ul>
+<li><strong>Bermuda with round, bleached dead spots</strong>, often 6 to 12 inches across, that don't green up with the rest of the lawn: <strong>spring dead spot</strong>. A fungus damaged the roots the fall before. The spots tend to come back in the same places, and weeds move into them.</li>
+<li><strong>Zoysia with large, straw-colored patches</strong> as it greens up: <strong>large patch</strong>. It grows when the soil is cooler than about 70&deg;F, so it shows up in spring and fall.</li>
+</ul>
+
+<h2>Summer (June to August)</h2>
+<ul>
+<li><strong>Fescue with round, yellow-brown thin patches</strong>, or blades with tan spots edged in brown: <strong>brown patch disease</strong>. Hot days, nights above 65&deg;F, high humidity, evening watering and summer fertilizer all make it worse.</li>
+<li><strong>Tan strips on hills, slopes and along the driveway:</strong> drought. Step on the grass. If your footprint stays, it needs water.</li>
+<li><strong>Grass that turned brown in a few days, with birds pecking at it:</strong> armyworms. See our <a href="../services/jackson-tn-armyworm-control">armyworm control</a> page.</li>
+</ul>
+
+<h2>Late Summer and Fall</h2>
+<ul>
+<li><strong>Patches you can roll back like a rug, or animals digging at night:</strong> white grubs eating the roots. Cut and lift a square foot of sod at the edge. More than about 5 to 10 C-shaped white grubs means it's worth treating.</li>
+</ul>
+
+<h2>Any Time of Year</h2>
+<ul>
+<li><strong>Small round spots with a dead center and a dark green ring:</strong> dog urine. Soak the spot with water soon after.</li>
+</ul>
+
+<h2>What to Do</h2>
+<ol>
+<li>Match the patch to the season and grass above before buying anything. Each cause has a different fix.</li>
+<li>Water early in the morning, not in the evening, so blades dry before night.</li>
+<li>Don't fertilize fescue in summer.</li>
+<li>For spring dead spot and large patch, the fungicide goes down <strong>in the fall</strong>, before you see damage. Spraying after the spots show up does little.</li>
+<li>Feed Bermuda from May through August so its runners can fill the dead spots. Fescue that thinned out in summer usually needs overseeding in September. (See <a href="fix-bare-spots-thin-lawn-jackson-tn">fixing bare spots</a>.)</li>
+</ol>
+<p>Not sure brown patches are the whole story? Start with our <a href="why-does-my-lawn-look-bad-jackson-tn">lawn checklist</a>.</p>
+`,
+"faq": [
+["Will brown patches in Bermuda grow back?",
+"Usually, yes. Bermuda spreads by runners, so spots from spring dead spot fill in by midsummer if the lawn is fed from May through August. The spots often come back in the same places the next spring unless they're treated in the fall."],
+["How do I know if I have grubs?",
+"Pull on the brown grass. If it lifts up like a loose rug with few roots, cut back a square foot of sod and count the C-shaped white grubs. More than about 5 to 10 is enough to treat."],
+["Should I spray fungicide when I see brown spots?",
+"For spring dead spot and large patch, spraying after you see damage does little. The treatment goes down in the fall. For brown patch in fescue, changing watering and skipping summer fertilizer helps most."],
+],
+"cta_title": "Brown Spots You Can't Figure Out?",
+"cta_text": "We diagnose brown patches and treat grubs, armyworms and lawn disease across Jackson and West Tennessee. We'll look at your yard for free.",
+},
+
+// ------------------------------------------------------------------
+// 3.
+{
+"slug": "why-is-my-grass-turning-yellow-jackson-tn",
+"title": "Why Is My Grass Turning Yellow? | Jackson, TN Lawn Care",
+"description": "Most yellow lawns in Jackson, TN are hungry, too wet or cut too short. Match what you see to the cause and what to do about it.",
+"h1": "Why Is My Grass Turning Yellow?",
+"sub": "Hungry, too wet or cut too short covers most yellow lawns around Jackson. Here's how to tell which.",
+"tag": "Lawn Fertilization",
+"summary": "A lawn that's pale all over usually needs fertilizer, yellow low spots usually stay soggy, and yellow right after mowing means the mower is too low. Here's the full list.",
+"date": "2026-12-30",
+"body": `
+<p>Most yellow lawns in Jackson are <strong>hungry, too wet, or cut too short</strong>. A lawn that's pale all over usually needs fertilizer, yellow low spots usually stay soggy, and yellow patches right after mowing mean the mower is set too low.</p>
+
+<h2>What You See and What It Usually Means</h2>
+<div class="table-wrap">
+<table>
+<tr><th>What you see</th><th>Likely cause</th></tr>
+<tr><td>Pale green or yellow all over, and you're mowing less often</td><td>Short on nitrogen</td></tr>
+<tr><td>Yellow in low spots that stay soft after rain</td><td>Too much water; clay drains slowly and roots can't breathe</td></tr>
+<tr><td>Yellow or brown stubble right after mowing</td><td>Scalping: too much blade cut at once</td></tr>
+<tr><td>Yellow stripes in straight lines</td><td>Fertilizer spread unevenly, with gaps between passes</td></tr>
+<tr><td>Patchy yellow on Bermuda in April and May</td><td>Normal spring green-up; wait for warm nights</td></tr>
+<tr><td>Still yellow after you fertilized</td><td>Soil pH may be off; a soil test tells you if you need lime</td></tr>
+<tr><td>Bright yellow-green clumps taller than the lawn</td><td>Nutsedge, a weed, not your grass</td></tr>
+<tr><td>Light yellow tint a few days after a weed treatment in hot weather</td><td>Normal with some weed killers; grows out in a week or two</td></tr>
+</table>
+</div>
+
+<h2>What to Do</h2>
+<ol>
+<li>Get a soil test through the Madison County Extension office before adding anything.</li>
+<li>Feed on your grass type's schedule: Bermuda and zoysia from May through August (see our <a href="bermuda-grass-fertilizer-schedule-west-tennessee">Bermuda fertilizer schedule</a>), fescue in the fall (see <a href="when-to-fertilize-fescue-west-tennessee">when to fertilize fescue</a>).</li>
+<li>Water deeply and less often, early in the morning, and only when the grass needs it.</li>
+<li>Raise the mower: about 1.5 to 2 inches for Bermuda and 3 to 4 inches for fescue. Mow often enough that you never cut off more than a third of the blade.</li>
+<li>Aerate if water sits on top of the soil.</li>
+</ol>
+<p>If the yellow comes with thin or bare spots, see <a href="fix-bare-spots-thin-lawn-jackson-tn">fixing bare spots</a>, or start with our <a href="why-does-my-lawn-look-bad-jackson-tn">lawn checklist</a>.</p>
+`,
+"faq": [
+["Should I fertilize yellow grass right away?",
+"Not always. Bermuda that's yellow in April is usually just waking up, and feeding it early mostly feeds weeds. Check your grass type and the season first, and a soil test if fertilizer hasn't helped before."],
+["Can too much water turn grass yellow?",
+"Yes. Clay soil around Jackson drains slowly, and grass in low spots that stay soggy turns yellow because the roots can't get air. Water less often, and aerate packed areas."],
+["Why is my grass yellow after mowing?",
+"The mower is probably set too low, or too much blade came off at once. Raise it to about 1.5 to 2 inches for Bermuda or 3 to 4 inches for fescue, and mow more often."],
+],
+"cta_title": "Want a Greener Lawn Without the Guesswork?",
+"cta_text": "Our fertilization programs are set to your grass type and soil across Jackson and West Tennessee. We'll take a look for free.",
+},
+
+// ------------------------------------------------------------------
+// 4.
+{
+"slug": "crabgrass-took-over-lawn-west-tennessee",
+"title": "Crabgrass Took Over My Lawn. What Now? | West Tennessee",
+"description": "How to treat crabgrass that's already in your Jackson, TN lawn, and the pre-emergent timing that stops it next year.",
+"h1": "Crabgrass Took Over My Lawn. What Do I Do Now?",
+"sub": "Treat it while it's small this year, then stop it before it sprouts next spring.",
+"tag": "Weed Control",
+"summary": "If crabgrass is already up, treat it while the plants are small. The lasting fix is a pre-emergent in late February or early March, a second one 6 to 8 weeks later, and a thicker lawn.",
+"date": "2026-12-30",
+"body": `
+<p>If crabgrass is already up, <strong>a weed killer made for crabgrass works best while the plants are small, usually May and June.</strong> The lasting fix is next spring: a pre-emergent in late February or early March, a second one 6 to 8 weeks later, and a thicker lawn.</p>
+
+<h2>How to Tell It's Crabgrass</h2>
+<ul>
+<li>Light green, wide blades that grow flat and spread out from the center like a star.</li>
+<li>Worst along driveways, sidewalks and thin spots, where the soil gets hot.</li>
+<li>Finger-like seed heads in late summer.</li>
+<li>It dies at the first frost and leaves brown bare spots where it was.</li>
+</ul>
+<p>Goosegrass looks similar but has a silvery-white center and is harder to kill.</p>
+
+<h2>Why It Got In</h2>
+<p>Crabgrass seed sprouts once the soil stays above about 55&deg;F for a few days and nights, usually in March in West Tennessee, and keeps sprouting for 2 to 3 months. It gets through when the pre-emergent went down late, wasn't watered in by rain within a day or two, or ran out by early summer. Thin grass and low mowing let sunlight reach the soil, and that helps the seed sprout.</p>
+
+<h2>If It's Already in Your Lawn</h2>
+<ol>
+<li>Treat young plants with a crabgrass weed killer labeled for your type of grass. Small plants with a few leaves usually die with one treatment. Big, spread-out plants need two or more.</li>
+<li>Don't rip out big mats in July. It leaves bare dirt, and more weeds sprout there.</li>
+<li>If it's late summer and the plants are huge, let the first frost kill them and put your effort into next spring.</li>
+<li>Feed Bermuda through the summer so it fills in the gaps crabgrass leaves.</li>
+</ol>
+
+<h2>How to Stop It Next Year</h2>
+<ol>
+<li>Put down the first pre-emergent by late February or early March, before the forsythia finishes blooming.</li>
+<li>Water it in with about half an inch of rain or irrigation within a day or two.</li>
+<li>Put down a second one 6 to 8 weeks later to last into summer.</li>
+<li>Mow at the right height so the grass shades the soil.</li>
+</ol>
+<div class="callout">
+<p><strong>Planning to seed?</strong> Pre-emergent also stops grass seed from sprouting, so don't use it where you plan to seed. See <a href="fix-bare-spots-thin-lawn-jackson-tn">fixing bare spots</a> for timing.</p>
+</div>
+<p>More detail on the spring windows is in our guide on <a href="when-to-apply-pre-emergent-west-tennessee">when to apply pre-emergent in West Tennessee</a>.</p>
+`,
+"faq": [
+["Is it too late to kill crabgrass in August?",
+"Big late-summer crabgrass is hard to kill and dies at the first frost anyway. At that point it's usually better to let frost take it and make sure pre-emergent goes down on time next spring."],
+["Why did I get crabgrass after putting down weed preventer?",
+"Usually the timing was off, it wasn't watered in within a day or two, or one application ran out by early summer. A second application 6 to 8 weeks after the first covers the rest of the season."],
+["Will pulling crabgrass fix the problem?",
+"Pulling a few small plants is fine, but pulling big mats leaves bare dirt where new weeds sprout. Treating young plants and thickening the lawn works better."],
+],
+"cta_title": "Want Crabgrass Stopped Before It Starts?",
+"cta_text": "Pre-emergent timed for West Tennessee and crabgrass treatment are part of every weed control program we run. Get on the schedule before the first spring round.",
+},
+
+// ------------------------------------------------------------------
+// 5.
+{
+"slug": "kill-clover-weeds-without-killing-grass-jackson-tn",
+"title": "How to Kill Clover and Weeds Without Killing Grass | Jackson, TN",
+"description": "How to spray clover, dandelions, henbit and other lawn weeds in Jackson, TN without hurting Bermuda, zoysia or fescue.",
+"h1": "How Do I Kill Clover and Weeds Without Killing My Grass?",
+"sub": "The right product, the right weather and a few days without mowing do most of the work.",
+"tag": "Weed Control",
+"summary": "Use a selective broadleaf weed killer labeled for your grass, spray on a mild day, and skip mowing for a couple of days. Most damage comes from heat, new grass or the wrong product.",
+"date": "2026-12-30",
+"body": `
+<p>Use a <strong>selective broadleaf weed killer labeled for your type of grass</strong>, spray it on a mild day when the weeds are growing, and don't mow for a couple of days before or after. Bermuda, zoysia and fescue all handle the common broadleaf weed killers. Most damage comes from spraying in the heat, spraying new grass, or using the wrong product for grassy weeds.</p>
+
+<h2>Know the Weed You're Fighting</h2>
+<ul>
+<li><strong>Clover:</strong> three round leaves and white flowers. Lots of clover usually means the lawn is short on nitrogen, so treat it and feed the grass.</li>
+<li><strong>Dandelion:</strong> yellow flowers and a deep taproot. Fall treatment kills the root best.</li>
+<li><strong>Henbit and chickweed:</strong> winter weeds with small purple or white flowers in March. They're easiest to kill small, in fall and winter, and die on their own by May. See our guide to <a href="winter-weeds-dormant-bermuda-lawn-west-tennessee">winter weeds</a>.</li>
+<li><strong>Wild violet:</strong> heart-shaped leaves in shady spots. It takes several treatments.</li>
+<li><strong>Spurge:</strong> a low mat with reddish stems in hot spots by the sidewalk in summer.</li>
+<li><strong>Crabgrass, dallisgrass and nutsedge:</strong> these are grassy weeds or sedges. Broadleaf weed killers don't touch them, and each needs its own product. See <a href="crabgrass-took-over-lawn-west-tennessee">crabgrass</a>.</li>
+</ul>
+
+<h2>How to Spray Without Hurting the Lawn</h2>
+<ol>
+<li>Read the label and make sure your grass type is listed. Some products that are fine on Bermuda will hurt other grasses.</li>
+<li>Spray on a mild day, roughly 60 to 85&deg;F, with no rain expected for a day. Heat stresses the grass, and cold slows the weeds down.</li>
+<li>Skip mowing for 2 days before and after so there's leaf to absorb the spray and time for it to work.</li>
+<li>Don't spray new seed or new sod until it has been mowed several times.</li>
+<li>Keep spray away from flower beds and gardens, and don't spray on windy days.</li>
+<li>Be careful with weed and feed on Bermuda in spring. It often feeds the lawn before the Bermuda is awake, so it feeds the weeds. Weed control and fertilizer on separate schedules usually work better.</li>
+</ol>
+
+<h2>Why Weeds Keep Coming Back</h2>
+<p>Weeds grow wherever grass is thin. Spraying kills what's there, but a thick lawn is what keeps new weeds out. That comes from feeding on the right schedule, mowing at the right height and aerating packed soil. Our <a href="why-does-my-lawn-look-bad-jackson-tn">lawn checklist</a> covers all of it.</p>
+`,
+"faq": [
+["Will weed killer hurt my Bermuda grass?",
+"Common selective broadleaf weed killers are labeled for Bermuda, zoysia and fescue. Problems usually come from spraying in high heat, spraying new grass, or using a product not labeled for your grass type."],
+["Why does my lawn have so much clover?",
+"Clover does well in lawns that are short on nitrogen. Treating it kills what's there, and feeding the grass on the right schedule helps keep it from coming back."],
+["When is the best time to spray lawn weeds in West Tennessee?",
+"Fall is best for most broadleaf weeds, especially dandelions and winter weeds. Spring and early summer work too, on mild days when the weeds are actively growing."],
+],
+"cta_title": "Tired of Spraying the Same Weeds Every Year?",
+"cta_text": "Weed control is our main service, with treatments timed for each season and spot treatments between visits. We'll look at your yard for free.",
+},
+
+// ------------------------------------------------------------------
+// 6.
+{
+"slug": "when-to-fertilize-fescue-west-tennessee",
+"title": "When to Fertilize Fescue in West Tennessee | Jackson, TN",
+"description": "Fescue in Jackson, TN gets fed mostly in September, October and November. A simple month-by-month fescue calendar for West Tennessee lawns.",
+"h1": "When Should I Fertilize Fescue in West Tennessee?",
+"sub": "Fescue is the opposite of Bermuda: it feeds in the fall, not the summer.",
+"tag": "Lawn Fertilization",
+"summary": "Fertilize fescue mostly in September, October and November, lightly in early spring if it's pale, and not in summer. Here's a month-by-month calendar for Jackson.",
+"date": "2026-12-30",
+"body": `
+<p>In Jackson, fertilize fescue mostly in the fall: <strong>September, October and November.</strong> Give it a light feeding in early spring if it looks pale, and skip summer fertilizer, which feeds brown patch disease more than the grass.</p>
+
+<h2>Why Fall</h2>
+<p>Fescue is a cool-season grass. It grows roots and fills in when the nights cool off, so fall feeding builds a thick lawn that holds up through next summer. Bermuda is the opposite: it grows in the heat and feeds from May through August. (See our <a href="bermuda-grass-fertilizer-schedule-west-tennessee">Bermuda fertilizer schedule</a>.)</p>
+
+<h2>Is My Lawn Fescue or Bermuda?</h2>
+<p>Fescue stays green all winter, grows in clumps instead of spreading runners, and has wider blades. Bermuda turns tan from about November to April. Many Jackson yards have Bermuda in the sun and fescue in the shade. Treat each area on its own schedule.</p>
+
+<h2>A Simple Fescue Calendar for Jackson</h2>
+<div class="table-wrap">
+<table>
+<tr><th>Time of year</th><th>What to do</th></tr>
+<tr><td>Late Feb &ndash; March</td><td>Pre-emergent for crabgrass (skip spots you seeded last fall), plus a light feeding if the lawn looks pale</td></tr>
+<tr><td>April &ndash; May</td><td>Mow at 3 to 4 inches and spot-treat weeds</td></tr>
+<tr><td>June &ndash; August</td><td>No fertilizer. Water deeply in the early morning, and watch for <a href="brown-patches-in-lawn-west-tennessee">brown patch</a></td></tr>
+<tr><td>September</td><td>Aerate, overseed thin spots, and make the first fall feeding</td></tr>
+<tr><td>October</td><td>Second feeding and broadleaf weed control</td></tr>
+<tr><td>November</td><td>Last feeding of the year</td></tr>
+</table>
+</div>
+
+<h2>How Much to Use</h2>
+<p>Start with a soil test from the Madison County Extension office. Use a fertilizer with at least 30% slow-release nitrogen, as UT Extension recommends, and follow the bag's rate.</p>
+<p>Thin fescue? See <a href="fix-bare-spots-thin-lawn-jackson-tn">fixing bare spots and thin grass</a>.</p>
+`,
+"faq": [
+["Can I fertilize fescue in summer?",
+"It's best not to. Summer fertilizer pushes soft growth in the heat and makes brown patch disease worse. Save the feeding for September through November."],
+["Should I fertilize fescue in spring?",
+"Only lightly, and only if it looks pale. Heavy spring feeding pushes top growth the grass can't support through summer."],
+["What if my yard has both fescue and Bermuda?",
+"Treat each area on its own schedule: Bermuda from May through August, fescue in the fall. Feeding the whole yard at once means one grass always gets it at the wrong time."],
+],
+"cta_title": "Want Your Fescue Fed on Schedule?",
+"cta_text": "We run fall fertilizer and overseeding programs for fescue and summer programs for Bermuda across Jackson and West Tennessee.",
+},
+
+// ------------------------------------------------------------------
+// 7.
+{
+"slug": "fix-bare-spots-thin-lawn-jackson-tn",
+"title": "How to Fix Bare Spots and Thin Grass | Jackson, TN",
+"description": "Seed, sod or wait? When and how to fix bare spots in Bermuda, fescue and zoysia lawns in Jackson, TN, and how to find why they went bare.",
+"h1": "How Do I Fix Bare Spots and Thin Grass?",
+"sub": "Seed, sod or wait: the answer depends on your grass type and the time of year.",
+"tag": "Lawn Care",
+"summary": "Fix Bermuda spots from late May through July, and overseed fescue in September or early October. Either way, find why the spot went bare first, or it will go bare again.",
+"date": "2026-12-30",
+"body": `
+<p>For Bermuda in Jackson, fix bare spots <strong>between late May and July</strong> with sod or Bermuda seed, once the soil is warm. Seeding Bermuda in the fall doesn't work. For fescue, overseed in <strong>September or early October</strong>. Either way, find out why the spot went bare first, or it will go bare again.</p>
+
+<h2>Find the Cause First</h2>
+<ul>
+<li><strong>Shade:</strong> Bermuda needs at least 6 hours of direct sun. Under big trees, plant fescue or make a mulch bed.</li>
+<li><strong>Packed soil:</strong> water runs off and roots can't grow down. Aerate first.</li>
+<li><strong>Foot or dog paths:</strong> grass can't take daily traffic. Stepping stones may be the better fix.</li>
+<li><strong>Disease or grubs:</strong> see <a href="brown-patches-in-lawn-west-tennessee">brown patches by season</a>.</li>
+<li><strong>Low spots that hold water:</strong> fill them with topsoil before planting.</li>
+</ul>
+
+<h2>Bermuda Lawns</h2>
+<ul>
+<li>Spots up to a few feet across usually fill in by themselves in one summer if you feed and water the lawn. Bermuda spreads by runners.</li>
+<li>For bigger areas, sod is fastest. Bermuda seed works too, planted in late May or June once the soil is warm.</li>
+<li>Keep new seed damp every day for the first 2 to 3 weeks.</li>
+<li>Don't put pre-emergent on spots you plan to seed.</li>
+</ul>
+
+<h2>Fescue Lawns</h2>
+<ul>
+<li>Aerate and overseed in September or early October, so the seed touches soil.</li>
+<li>Water lightly every day until the seedlings are up, then less often and more deeply.</li>
+<li>Avoid spring seeding when you can. Young fescue often dies in its first summer heat.</li>
+</ul>
+<p>See <a href="when-to-fertilize-fescue-west-tennessee">when to fertilize fescue</a> for the full fall schedule.</p>
+
+<h2>Zoysia Lawns</h2>
+<p>Zoysia spreads slowly. Patch bare spots with sod or plugs in early summer.</p>
+`,
+"faq": [
+["Can I seed Bermuda in the fall?",
+"No. Bermuda seed needs warm soil to sprout and won't establish before winter. Seed or sod Bermuda from late May through July."],
+["Should I seed or sod bare spots?",
+"Sod is fastest and works any time the grass is growing. Seed costs less but needs daily watering for 2 to 3 weeks and the right season: early summer for Bermuda, September or early October for fescue."],
+["Why do my bare spots keep coming back?",
+"Something is still killing the grass there: shade, packed soil, foot traffic, standing water, disease or grubs. Fix that first, then replant."],
+],
+"cta_title": "Bare Spots That Won't Fill In?",
+"cta_text": "We aerate and overseed fescue in the fall, help Bermuda fill in with summer feeding, and can tell you why a spot keeps dying.",
+},
+
     // ------------------------------------------------------------------
     {
         "slug": "when-to-apply-pre-emergent-west-tennessee",

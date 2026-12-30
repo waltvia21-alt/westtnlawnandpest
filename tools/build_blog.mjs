@@ -251,13 +251,13 @@ for (const p of POSTS) console.log(`  ${SITE}/blog/${p.slug}`);
 
 // Which posts each service/location page links to (by slug). Pages not listed get none.
 const RELATED = {
-  "services/jackson-tn-weed-control.html": ["when-to-apply-pre-emergent-west-tennessee", "winter-weeds-dormant-bermuda-lawn-west-tennessee"],
-  "services/jackson-tn-lawn-fertilization.html": ["bermuda-grass-fertilizer-schedule-west-tennessee", "when-to-apply-pre-emergent-west-tennessee"],
+  "services/jackson-tn-weed-control.html": ["crabgrass-took-over-lawn-west-tennessee", "kill-clover-weeds-without-killing-grass-jackson-tn", "when-to-apply-pre-emergent-west-tennessee", "winter-weeds-dormant-bermuda-lawn-west-tennessee"],
+  "services/jackson-tn-lawn-fertilization.html": ["bermuda-grass-fertilizer-schedule-west-tennessee", "when-to-fertilize-fescue-west-tennessee", "why-is-my-grass-turning-yellow-jackson-tn", "when-to-apply-pre-emergent-west-tennessee"],
   "services/jackson-tn-mole-control.html": ["mole-control-west-tennessee"],
   "services/jackson-tn-flea-tick-control.html": ["fleas-and-ticks-in-winter-west-tennessee"],
   "services/jackson-tn-perimeter-pest-control.html": ["fleas-and-ticks-in-winter-west-tennessee"],
   "services/jackson-tn-pest-control.html": ["mole-control-west-tennessee", "fleas-and-ticks-in-winter-west-tennessee"],
-  "locations/jackson-tn.html": ["when-to-apply-pre-emergent-west-tennessee", "winter-weeds-dormant-bermuda-lawn-west-tennessee", "bermuda-grass-fertilizer-schedule-west-tennessee"],
+  "locations/jackson-tn.html": ["why-does-my-lawn-look-bad-jackson-tn", "brown-patches-in-lawn-west-tennessee", "when-to-apply-pre-emergent-west-tennessee", "winter-weeds-dormant-bermuda-lawn-west-tennessee", "bermuda-grass-fertilizer-schedule-west-tennessee"],
 };
 
 const LINKS_CSS = `<style>
